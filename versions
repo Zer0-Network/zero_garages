@@ -1,6 +1,10 @@
 {
   "schema": 1,
   "resource": "zero_garages",
-  "version": "0.3.35",
-  "download": "https://portal.cfx.re/assets/granted-assets"
+  "version": "0.3.70",
+  "download": "https://portal.cfx.re/assets/granted-assets",
+  "notes": [
+    "ES: Corrige el bloqueo de salidas contiguas al retirar varios vehículos terrestres de garajes públicos y privados. La retirada comprueba el espacio y la orientación del vehículo ya retirado.",
+    "EN: Fixes adjacent exits being blocked when retrieving multiple land vehicles from public and private garages. Retrieval checks the space occupied by the previously retrieved vehicle and its heading."
+  ]
 }
